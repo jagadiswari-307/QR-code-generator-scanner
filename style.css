@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.container{
+    margin-top:50px;
+}
+
+input{
+    padding:10px;
+    width:300px;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    cursor:pointer;
+}
+
+#imgBox{
+    margin-top:20px;
+}
+
+img{
+    width:250px;
+}
